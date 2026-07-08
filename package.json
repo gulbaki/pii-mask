@@ -28,6 +28,14 @@
   ],
   "author": "bakigul",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gulbaki/pii-mask.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gulbaki/pii-mask/issues"
+  },
+  "homepage": "https://github.com/gulbaki/pii-mask#readme",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
