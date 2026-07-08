@@ -1,0 +1,32 @@
+{
+  "customer": {
+    "name": "Ayşe Kaya",
+    "tckn": "29417638538",
+    "phone": "+90 532 555 12 34",
+    "address": "Bağdat Caddesi No: 123, Kadıköy, İstanbul"
+  },
+  "vehicle": {
+    "plate": "34 ABC 123",
+    "make": "Renault",
+    "model": "Clio",
+    "year": 2019
+  },
+  "payment": {
+    "iban": "TR620001001234567890123456",
+    "bankName": "Örnek Bank"
+  },
+  "claim": {
+    "policyNo": "POL-2026-004821",
+    "claimNo": "CLM-2026-009317",
+    "description": "Sigortalı, 34 ABC 123 plakalı aracıyla kavşakta trafik kazası yaptı. Kaza tutanağında sürücünün TCKN numarası 29417638538 olarak kayıtlıdır. Sürücüye ulaşmak için +90 532 555 12 34 numaralı telefon kullanıldı. Ödeme IBAN TR620001001234567890123456 hesabına yapılacaktır."
+  },
+  "documents": [
+    { "invoiceNo": "INV-2026-00042", "taxNo": "7314829650" },
+    { "invoiceNo": "INV-2026-00043", "taxNo": "7314829650" }
+  ],
+  "notes": [
+    "Müşteri kaza yerinde ifade verdi.",
+    "Müşteriyle +90 532 555 12 34 numarasından tekrar görüşüldü.",
+    "Adres teyidi tamamlandı."
+  ]
+}

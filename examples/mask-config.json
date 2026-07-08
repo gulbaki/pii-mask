@@ -1,0 +1,17 @@
+{
+  "fields": {
+    "customer.name": "NAME",
+    "customer.tckn": "TCKN",
+    "customer.phone": "PHONE",
+    "customer.address": "ADDRESS",
+    "vehicle.plate": "PLATE",
+    "payment.iban": "IBAN",
+    "claim.policyNo": "POLICY_NO",
+    "documents[].invoiceNo": "INVOICE_NO",
+    "documents[].taxNo": "VKN"
+  },
+  "scanTextFields": {
+    "claim.description": ["NAME", "TCKN", "IBAN", "PHONE", "PLATE"],
+    "notes[]": ["NAME", "PHONE", "ADDRESS"]
+  }
+}

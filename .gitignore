@@ -1,0 +1,5 @@
+node_modules
+dist
+*.enc
+.env
+.claude/settings.local.json
